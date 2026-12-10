@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="SMARTCARD_contactless.vcxproj" Id="da5c7810-2ef0-4540-b106-d23b7d6ef5a9" />
+</Solution>
